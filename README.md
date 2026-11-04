@@ -1,10 +1,8 @@
 # Scriptor per a Windows
 
-Versió estable actual: **1.12.2**.
-
-- [Descarregar Scriptor 1.12.2](https://github.com/queco-jones/scriptor-releases/releases/download/v1.12.2/Scriptor-Setup-1.12.2.exe)
+- [Descarregar Scriptor](https://github.com/queco-jones/scriptor-releases/releases/download/v1.12.2/Scriptor-Setup-1.12.2.exe)
 - [Canvis i fitxers de la versió](https://github.com/queco-jones/scriptor-releases/releases/tag/v1.12.2)
-- [Scriptor Admin 1.12.2 — canal independent](https://github.com/queco-jones/scriptor-releases/releases/tag/admin-v1.12.2)
+- [Scriptor Admin — canal independent](https://github.com/queco-jones/scriptor-releases/releases/tag/admin-v1.12.2)
 
 Scriptor descarrega les actualitzacions de manteniment en segon pla i les aplica amb **Actualitzar i reiniciar**, encara que no hi hagi una llicència activa. Les funcions del programa i l’accés a betes continuen subjectes als permisos de la llicència.
 
